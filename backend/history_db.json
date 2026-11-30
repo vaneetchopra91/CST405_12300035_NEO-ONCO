@@ -1,0 +1,39 @@
+[
+    {
+        "id": "1787397967.109194",
+        "timestamp": "2026-08-22T16:56:07.109194",
+        "type": "brain_tumor",
+        "prediction": "Glioma",
+        "confidence": 0.7899,
+        "report": {
+            "diagnosis": "Primary radiological indication of Glioma with 79.0% algorithmic certainty. Urgent specialist clinical correlation advised.",
+            "localization": "Focal structural hyperintensity and altered tissue morphology consistent with a Glioma lesion highlighted by Grad-CAM saliency gradients.",
+            "stage": "Histopathological evaluation and stereotactic biopsy required for definitive WHO grading.",
+            "summary": "\u2022 Primary AI Classification: Glioma\n\u2022 Algorithmic Certainty: 79.0%\n\nThe deep learning model identified abnormal tissue density and spatial features characteristic of Glioma. High-gradient saliency activation indicates primary convolutional focus along the lesion boundaries.",
+            "precautions": "Avoid strenuous physical exertion. Closely monitor for signs of increased intracranial pressure (severe morning nausea, visual disturbances, new focal seizures).",
+            "future_steps": "Recommend high-resolution 3T MRI with gadolinium contrast, MR spectroscopy, and multidisciplinary neuro-oncology consultation.",
+            "hospital_recommendations": "1. Max Super Speciality - Institute of Neurosciences\n2. Apollo Proton Cancer Centre - Neuro-Oncology Unit\n3. Christian Medical College (CMC) - Dept of Neurological Sciences"
+        },
+        "files": [
+            "uploads/no_tumour.jpg"
+        ],
+        "additional_data": {
+            "ml_results": [
+                {
+                    "prediction": "Glioma",
+                    "confidence": 0.7899,
+                    "heatmap_url": "/static/heatmap_no_tumour.jpg",
+                    "original_image_url": "/uploads/no_tumour.jpg",
+                    "processing_metrics": {
+                        "inference_time_ms": 7768
+                    }
+                }
+            ],
+            "responsible_ai": {
+                "safety_flag": false,
+                "safety_message": null,
+                "disclaimer": "This system is an assistive clinical neuro-radiology tool and NOT a replacement for professional medical diagnosis. All predictions must be verified by a qualified healthcare professional."
+            }
+        }
+    }
+]
